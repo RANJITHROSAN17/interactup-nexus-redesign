@@ -155,7 +155,7 @@ export default function Hero() {
               <img
                 src={publicImage('gallery-battle.png')}
                 alt="Students participating in an InteractUp speaking battle"
-                fetchPriority="high"
+                fetchpriority="high"
                 decoding="async"
                 style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block', filter: 'saturate(0.72) contrast(1.02) brightness(0.98)' }}
               />

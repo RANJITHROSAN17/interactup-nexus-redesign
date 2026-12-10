@@ -9,7 +9,7 @@ A complete redesign concept for [InteractUp](https://www.interactup.in/), built 
 
 ## 🌐 GitHub Pages & Source
 
-- **Pages URL:** [InteractUp on GitHub Pages](https://ranjithrosan17.github.io/interactup-nexus-redesign/) (deployment activates after the one-time Pages source switch below)
+- **Live website:** [InteractUp on GitHub Pages](https://ranjithrosan17.github.io/interactup-nexus-redesign/)
 - **Source code:** [GitHub repository](https://github.com/RANJITHROSAN17/interactup-nexus-redesign)
 - **Deployment workflow:** `.github/workflows/deploy-pages.yml`.
 
@@ -108,10 +108,13 @@ npm ci
 # 2. Start dev server
 npm run dev
 
-# 3. Build for production
+# 3. Smoke-test that the application renders
+npm run test:smoke
+
+# 4. Build for production
 npm run build
 
-# 4. Preview production build
+# 5. Preview production build
 npm run preview
 ```
 
@@ -121,13 +124,11 @@ The dev server runs on `http://localhost:4173`.
 
 ## Deploy
 
-### GitHub Pages (configured)
+### GitHub Pages (deployed)
 
-This repository deploys with the workflow in `.github/workflows/deploy-pages.yml`.
+This repository deploys with the workflow in `.github/workflows/deploy-pages.yml`. Pages is configured to use **GitHub Actions**; pushes to `main` build the app and publish `dist/`.
 
-1. One time, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
-2. Push changes to `main` (or run the workflow manually from **Actions**); the workflow installs the locked dependencies, builds the Vite site, and publishes `dist/`.
-3. The Vite base path is derived from the repository name in GitHub Actions, and public images use the same base so the project site works at `/interactup-nexus-redesign/`.
+For a fresh setup, select **GitHub Actions** under **Settings → Pages → Build and deployment → Source**. Vite derives the project base path from the repository name, and the public image URLs use that same base.
 
 Live site: <https://ranjithrosan17.github.io/interactup-nexus-redesign/>
 
