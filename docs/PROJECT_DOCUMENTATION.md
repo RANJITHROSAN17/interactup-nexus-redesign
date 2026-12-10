@@ -7,7 +7,7 @@
 
 **Project name:** InteractUp — Website Redesign  
 **Concept line:** *“Start small. Go national.”*  
-**Live website:** [InteractUp on GitHub Pages](https://ranjithrosan17.github.io/interactup-nexus-redesign/)
+**GitHub Pages URL:** [Deployment target](https://ranjithrosan17.github.io/interactup-nexus-redesign/)
 
 **Source code:** [GitHub repository](https://github.com/RANJITHROSAN17/interactup-nexus-redesign)
 
@@ -214,11 +214,11 @@ The layout was designed mobile-first in behavior and tested across breakpoints:
 
 ## 11. Deployment
 
-The site is published on GitHub Pages: [InteractUp on GitHub Pages](https://ranjithrosan17.github.io/interactup-nexus-redesign/).
+The GitHub Pages deployment target is [InteractUp on GitHub Pages](https://ranjithrosan17.github.io/interactup-nexus-redesign/). The workflow can publish after the repository's legacy Pages source is switched to GitHub Actions.
 
 ### GitHub Pages (automated)
 - The workflow is `.github/workflows/deploy-pages.yml`.
-- GitHub Pages uses **GitHub Actions** as its build and deployment source.
+- One-time setup: in **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**. The repository's initial Pages configuration used legacy branch publishing, which must be switched before the workflow can deploy.
 - On pushes to `main`, the workflow runs `npm ci`, builds the Vite app, and publishes `dist/`.
 - Vite automatically applies the repository subpath in GitHub Actions builds, and all public image URLs use the same base path.
 
@@ -248,13 +248,12 @@ If extended beyond the hackathon round, the next steps would be:
 
 - [x] Functional redesigned website
 - [x] Responsive UI/UX
-- [x] Source code
+- [x] Public GitHub source: https://github.com/RANJITHROSAN17/interactup-nexus-redesign
 - [x] Project documentation
 - [x] Tools & AI disclosure
-- [ ] Live deployed link (add after deployment)
-- [ ] GitHub/Drive source link (add after upload)
-- [ ] Walkthrough video (record and add link)
-- [ ] Final Word document with all links (fill placeholders and export/share)
+- [ ] GitHub Pages deployment (switch the Pages source to GitHub Actions)
+- [ ] Walkthrough video (record and add the public link)
+- [ ] Final Word document (add participant/team name, video, Drive folder, and signature if required)
 
 ---
 

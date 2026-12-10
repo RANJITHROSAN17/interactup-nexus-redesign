@@ -19,6 +19,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      pages_build_type: ${{ steps.pages-source.outputs.build_type }}
     steps:
       - name: Check out source
         uses: actions/checkout@v7
@@ -29,15 +31,20 @@ jobs:
           node-version: 24
           cache: npm
 
-      - name: Set Pages deployment source to GitHub Actions
+      - name: Check GitHub Pages source
+        id: pages-source
         uses: actions/github-script@v9
         with:
           script: |
-            await github.request('PUT /repos/{owner}/{repo}/pages', {
+            const { data } = await github.request('GET /repos/{owner}/{repo}/pages', {
               owner: context.repo.owner,
               repo: context.repo.repo,
-              build_type: 'workflow',
             })
+            core.setOutput('build_type', data.build_type)
+            core.info(`GitHub Pages build type: ${data.build_type}`)
+            if (data.build_type !== 'workflow') {
+              core.warning('GitHub Pages is still set to legacy branch publishing. Set Settings → Pages → Source to GitHub Actions; deployment will be skipped.')
+            }
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
@@ -54,6 +61,7 @@ jobs:
           path: ./dist
 
   deploy:
+    if: needs.build.outputs.pages_build_type == 'workflow'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

@@ -14,9 +14,10 @@
 
 ## GitHub Pages deployment
 
-The repository includes `.github/workflows/deploy-pages.yml`. It builds the Vite project and publishes `dist/` on pushes to `main`; the workflow also requests GitHub Actions as the Pages source. If repository policy blocks the automatic setting change, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
+The repository includes `.github/workflows/deploy-pages.yml`. It builds the Vite project and publishes `dist/` on pushes to `main`.
 
-Check the **Actions** tab until “Deploy GitHub Pages” succeeds.
+1. One time, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions** (the repository is currently configured for legacy branch publishing).
+2. Check the **Actions** tab until “Deploy GitHub Pages” succeeds.
 
 Live URL: https://ranjithrosan17.github.io/interactup-nexus-redesign/
 

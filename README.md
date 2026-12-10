@@ -7,11 +7,11 @@ A complete redesign concept for [InteractUp](https://www.interactup.in/), built 
 
 ---
 
-## 🌐 Live Website
+## 🌐 GitHub Pages & Source
 
-- **Live URL:** [InteractUp on GitHub Pages](https://ranjithrosan17.github.io/interactup-nexus-redesign/)
+- **Pages URL:** [InteractUp on GitHub Pages](https://ranjithrosan17.github.io/interactup-nexus-redesign/) (deployment activates after the one-time Pages source switch below)
 - **Source code:** [GitHub repository](https://github.com/RANJITHROSAN17/interactup-nexus-redesign)
-- **Deployment:** GitHub Actions workflow in `.github/workflows/deploy-pages.yml`.
+- **Deployment workflow:** `.github/workflows/deploy-pages.yml`.
 
 ---
 
@@ -123,10 +123,11 @@ The dev server runs on `http://localhost:4173`.
 
 ### GitHub Pages (configured)
 
-This repository deploys with the workflow in `.github/workflows/deploy-pages.yml`. The workflow requests GitHub Actions as the Pages source using its `pages: write` permission; if a repository policy blocks that update, set it manually under **Settings → Pages → Build and deployment → Source**.
+This repository deploys with the workflow in `.github/workflows/deploy-pages.yml`.
 
-1. Push changes to `main` (or run the workflow manually from **Actions**); the workflow installs the locked dependencies, builds the Vite site, and publishes `dist/`.
-2. The Vite base path is derived from the repository name in GitHub Actions, and public images use the same base so the project site works at `/interactup-nexus-redesign/`.
+1. One time, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
+2. Push changes to `main` (or run the workflow manually from **Actions**); the workflow installs the locked dependencies, builds the Vite site, and publishes `dist/`.
+3. The Vite base path is derived from the repository name in GitHub Actions, and public images use the same base so the project site works at `/interactup-nexus-redesign/`.
 
 Live site: <https://ranjithrosan17.github.io/interactup-nexus-redesign/>
 
