@@ -7,7 +7,7 @@
 
 **Project name:** InteractUp — Website Redesign  
 **Concept line:** *“Start small. Go national.”*  
-**GitHub Pages URL:** [Deployment target](https://ranjithrosan17.github.io/interactup-nexus-redesign/)
+**Live website:** [InteractUp on GitHub Pages](https://ranjithrosan17.github.io/interactup-nexus-redesign/)
 
 **Source code:** [GitHub repository](https://github.com/RANJITHROSAN17/interactup-nexus-redesign)
 
@@ -214,13 +214,13 @@ The layout was designed mobile-first in behavior and tested across breakpoints:
 
 ## 11. Deployment
 
-The GitHub Pages deployment target is [InteractUp on GitHub Pages](https://ranjithrosan17.github.io/interactup-nexus-redesign/). The workflow can publish after the repository's legacy Pages source is switched to GitHub Actions.
+The site is deployed on GitHub Pages: [InteractUp live website](https://ranjithrosan17.github.io/interactup-nexus-redesign/).
 
 ### GitHub Pages (automated)
 - The workflow is `.github/workflows/deploy-pages.yml`.
-- One-time setup: in **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**. The repository's initial Pages configuration used legacy branch publishing, which must be switched before the workflow can deploy.
-- On pushes to `main`, the workflow runs `npm ci`, builds the Vite app, and publishes `dist/`.
-- Vite automatically applies the repository subpath in GitHub Actions builds, and all public image URLs use the same base path.
+- GitHub Pages is configured to use **GitHub Actions** as its build and deployment source.
+- On pushes to `main`, the workflow installs dependencies, smoke-tests the React render, builds the Vite app, and publishes `dist/`.
+- Vite applies the repository subpath in GitHub Actions builds, and all public image URLs use the same base path.
 
 ### Other static hosts
 - Build command: `npm run build`
@@ -251,7 +251,7 @@ If extended beyond the hackathon round, the next steps would be:
 - [x] Public GitHub source: https://github.com/RANJITHROSAN17/interactup-nexus-redesign
 - [x] Project documentation
 - [x] Tools & AI disclosure
-- [ ] GitHub Pages deployment (switch the Pages source to GitHub Actions)
+- [x] Live GitHub Pages deployment: https://ranjithrosan17.github.io/interactup-nexus-redesign/
 - [ ] Walkthrough video (record and add the public link)
 - [ ] Final Word document (add participant/team name, video, Drive folder, and signature if required)
 

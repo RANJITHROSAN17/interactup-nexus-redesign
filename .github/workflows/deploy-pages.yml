@@ -52,6 +52,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Smoke-test the app render
+        run: npm run test:smoke
+
       - name: Build site
         run: npm run build
 
@@ -61,7 +64,7 @@ jobs:
           path: ./dist
 
   deploy:
-    if: needs.build.outputs.pages_build_type == 'workflow'
+    if: needs.build.outputs.pages_build_type == 'workflow' && github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

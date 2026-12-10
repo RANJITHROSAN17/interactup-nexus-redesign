@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Menu, X, ArrowUpRight } from 'lucide-react';
 import { NAV_LINKS } from '../data/content';
+import { publicImage } from '../utils/assets';
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);

@@ -4,7 +4,7 @@
 
 ## Required items
 
-- [ ] **Live website** — GitHub Pages: https://ranjithrosan17.github.io/interactup-nexus-redesign/
+- [x] **Live website** — GitHub Pages: https://ranjithrosan17.github.io/interactup-nexus-redesign/
 - [x] **Source code** — public repository: https://github.com/RANJITHROSAN17/interactup-nexus-redesign
 - [ ] **Walkthrough video** — record a 2–5 minute demo and upload it to Google Drive or YouTube (unlisted).
 - [x] **Project documentation** — `docs/PROJECT_DOCUMENTATION.md` and the Word document.
@@ -14,10 +14,9 @@
 
 ## GitHub Pages deployment
 
-The repository includes `.github/workflows/deploy-pages.yml`. It builds the Vite project and publishes `dist/` on pushes to `main`.
+The repository includes `.github/workflows/deploy-pages.yml`. GitHub Pages is configured to use **GitHub Actions**; pushes to `main` run the render smoke test, build the Vite project, and publish `dist/`.
 
-1. One time, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions** (the repository is currently configured for legacy branch publishing).
-2. Check the **Actions** tab until “Deploy GitHub Pages” succeeds.
+Check the **Actions** tab for the latest “Deploy GitHub Pages” run.
 
 Live URL: https://ranjithrosan17.github.io/interactup-nexus-redesign/
 
