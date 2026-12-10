@@ -1,3 +1,5 @@
+import { publicImage } from '../utils/assets';
+
 export const STATS = [
   { value: 6000, suffix: '+', label: 'Community members', note: 'across India & beyond' },
   { value: 45, suffix: '+', label: 'Campus chapters', note: 'premier institutions' },
@@ -192,12 +194,12 @@ export const PARTNER_BENEFITS = [
 ];
 
 export const GALLERY = [
-  { src: '/images/gallery-agam.png', alt: 'Inspire Talk with Agam Agarwal, Tech Lead', label: 'Leader Talks', title: 'Inspire Talk: Agam Agarwal' },
-  { src: '/images/gallery-battle.png', alt: 'Intense speaking battle at InteractUp', label: 'Debates & Battles', title: 'Intense Speaking Battle' },
-  { src: '/images/gallery-bain.png', alt: 'Leader Talk with VP, Bain & Company', label: 'Leader Talks', title: 'Leader Talk: VP, Bain & Company' },
-  { src: '/images/gallery-meetup.png', alt: 'Professional meetup in Bangalore', label: 'Workshops & Meetups', title: 'Professional Meetup, Bangalore' },
-  { src: '/images/gallery-rajeev.png', alt: 'Inspire Talk with Rajeev Tiwari', label: 'Leader Talks', title: 'Inspire Talk: Rajeev Tiwari' },
-  { src: '/images/gallery-startup.png', alt: 'StartUp to ScaleUp session with Satya Mehta', label: 'Workshops & Meetups', title: 'StartUp to ScaleUp' },
+  { src: publicImage('gallery-agam.png'), alt: 'Inspire Talk with Agam Agarwal, Tech Lead', label: 'Leader Talks', title: 'Inspire Talk: Agam Agarwal' },
+  { src: publicImage('gallery-battle.png'), alt: 'Intense speaking battle at InteractUp', label: 'Debates & Battles', title: 'Intense Speaking Battle' },
+  { src: publicImage('gallery-bain.png'), alt: 'Leader Talk with VP, Bain & Company', label: 'Leader Talks', title: 'Leader Talk: VP, Bain & Company' },
+  { src: publicImage('gallery-meetup.png'), alt: 'Professional meetup in Bangalore', label: 'Workshops & Meetups', title: 'Professional Meetup, Bangalore' },
+  { src: publicImage('gallery-rajeev.png'), alt: 'Inspire Talk with Rajeev Tiwari', label: 'Leader Talks', title: 'Inspire Talk: Rajeev Tiwari' },
+  { src: publicImage('gallery-startup.png'), alt: 'StartUp to ScaleUp session with Satya Mehta', label: 'Workshops & Meetups', title: 'StartUp to ScaleUp' },
 ];
 
 export const FAQS = [
@@ -215,7 +217,7 @@ export const FAQS = [
   },
   {
     q: 'How can a college or university partner with InteractUp?',
-    a: 'Colleges can launch an official InteractUp chapter to bring verified campus visibility, student-support R&D, live industry projects, curated internships, and international delegation pathways directly to their students. Reach out through the partner form on the site.',
+    a: 'Colleges can launch an official InteractUp chapter to bring verified campus visibility, student-support R&D, live industry projects, curated internships, and international delegation pathways directly to their students. For partnership enquiries, visit InteractUp’s official partnership page at interactup.in/#partner.'
   },
   {
     q: 'How can companies and brands collaborate?',

@@ -56,7 +56,7 @@ export default function Navbar() {
         gap: 24,
       }}>
         <a href="#top" onClick={(e) => handleNav(e, '#top')} style={{ display: 'inline-flex', alignItems: 'center', gap: 12, textDecoration: 'none', flexShrink: 0 }}>
-          <img src="/images/logo.png" alt="InteractUp logo" style={{ width: 42, height: 42, objectFit: 'contain' }} />
+          <img src={publicImage('logo.png')} alt="InteractUp logo" style={{ width: 42, height: 42, objectFit: 'contain' }} />
           <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 1 }}>
             <span style={{ fontFamily: "'DM Sans', sans-serif", fontWeight: 800, fontSize: 20, letterSpacing: '0.08em', color: '#182219' }}>INTERACTUP</span>
             <span style={{ fontSize: 9, fontWeight: 600, letterSpacing: '0.22em', color: '#5E6A60', marginTop: 4, textTransform: 'uppercase' }}>Accelerating Potential</span>

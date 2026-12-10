@@ -7,9 +7,11 @@
 
 **Project name:** InteractUp — Website Redesign  
 **Concept line:** *“Start small. Go national.”*  
-**Live website:** `[ADD DEPLOYED URL HERE]`  
-**Source code:** `[ADD GITHUB / DRIVE LINK HERE]`  
-**Walkthrough video:** `[ADD VIDEO LINK HERE]`
+**GitHub Pages URL:** [Deployment target](https://ranjithrosan17.github.io/interactup-nexus-redesign/)
+
+**Source code:** [GitHub repository](https://github.com/RANJITHROSAN17/interactup-nexus-redesign)
+
+**Walkthrough video:** Pending — add the public Drive or YouTube link after recording.
 
 ### One-line idea
 A bold, human-first redesign that turns InteractUp’s website into a clear launchpad for four audiences — students, colleges, companies, and community builders — while keeping the energy, warmth, and mission of the real InteractUp movement.
@@ -212,20 +214,18 @@ The layout was designed mobile-first in behavior and tested across breakpoints:
 
 ## 11. Deployment
 
-The site is deploy-ready.
+The GitHub Pages deployment target is [InteractUp on GitHub Pages](https://ranjithrosan17.github.io/interactup-nexus-redesign/). The workflow can publish after the repository's legacy Pages source is switched to GitHub Actions.
 
-### Recommended: Vercel
-1. Push the project to GitHub.
-2. Import the repo in Vercel.
-3. Framework preset: Vite.
-4. Build command: `npm run build`  
-   Output directory: `dist`
-5. Deploy.
+### GitHub Pages (automated)
+- The workflow is `.github/workflows/deploy-pages.yml`.
+- One-time setup: in **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**. The repository's initial Pages configuration used legacy branch publishing, which must be switched before the workflow can deploy.
+- On pushes to `main`, the workflow runs `npm ci`, builds the Vite app, and publishes `dist/`.
+- Vite automatically applies the repository subpath in GitHub Actions builds, and all public image URLs use the same base path.
 
-### Also works on Netlify
+### Other static hosts
 - Build command: `npm run build`
-- Publish directory: `dist`
-- `_redirects` file included for SPA routing.
+- Publish/output directory: `dist`
+- The included `public/_redirects` file supports Netlify SPA routing.
 
 ---
 
@@ -248,13 +248,12 @@ If extended beyond the hackathon round, the next steps would be:
 
 - [x] Functional redesigned website
 - [x] Responsive UI/UX
-- [x] Source code
+- [x] Public GitHub source: https://github.com/RANJITHROSAN17/interactup-nexus-redesign
 - [x] Project documentation
 - [x] Tools & AI disclosure
-- [ ] Live deployed link (add after deployment)
-- [ ] GitHub/Drive source link (add after upload)
-- [ ] Walkthrough video (record and add link)
-- [ ] Final Word document with all links (fill placeholders and export/share)
+- [ ] GitHub Pages deployment (switch the Pages source to GitHub Actions)
+- [ ] Walkthrough video (record and add the public link)
+- [ ] Final Word document (add participant/team name, video, Drive folder, and signature if required)
 
 ---
 

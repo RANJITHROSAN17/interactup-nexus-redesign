@@ -1,5 +1,6 @@
 import { ArrowUpRight, Play, Star } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { publicImage } from '../utils/assets';
 
 const EASE = [0.22, 1, 0.36, 1];
 
@@ -152,8 +153,10 @@ export default function Hero() {
             {/* Main photo card */}
             <div className="hero-photo-main">
               <img
-                src="/images/gallery-battle.png"
+                src={publicImage('gallery-battle.png')}
                 alt="Students participating in an InteractUp speaking battle"
+                fetchPriority="high"
+                decoding="async"
                 style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block', filter: 'saturate(0.72) contrast(1.02) brightness(0.98)' }}
               />
               <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(24,34,25,0.55) 0%, rgba(24,34,25,0.0) 45%)' }} />

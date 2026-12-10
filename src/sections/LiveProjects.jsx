@@ -1,5 +1,6 @@
 import { ArrowUpRight, MapPin, ClipboardCheck, Users, Building2 } from 'lucide-react';
 import Reveal from '../components/Reveal';
+import { publicImage } from '../utils/assets';
 
 const CITIES = ['Delhi NCR', 'Mumbai', 'Bengaluru', 'Pune', 'Kolkata', 'Tier-2/3 Hubs'];
 
@@ -34,8 +35,10 @@ export default function LiveProjects() {
                 background: '#DAD6CD',
               }}>
                 <img
-                  src="/images/gallery-meetup.png"
+                  src={publicImage('gallery-meetup.png')}
                   alt="InteractUp community meetup and professional networking"
+                  loading="lazy"
+                  decoding="async"
                   style={{ width: '100%', height: '100%', objectFit: 'cover', filter: 'saturate(0.68) contrast(1.02) brightness(0.96)' }}
                 />
                 <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(24,34,25,0.62) 0%, rgba(24,34,25,0.05) 50%)' }} />

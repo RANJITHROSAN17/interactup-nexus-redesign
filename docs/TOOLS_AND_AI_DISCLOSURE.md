@@ -31,7 +31,7 @@
 | Vite dev server | Local development and preview |
 | Browser DevTools (Chrome/Edge) | Responsive testing, debugging, layout inspection |
 | Git + GitHub | Version control and source submission |
-| Vercel / Netlify | Deployment / hosting |
+| GitHub Pages + GitHub Actions | Automated static deployment |
 | Google Drive | Submission assets (video/docs) |
 | Microsoft Word / Google Docs | Final submission document compilation |
 

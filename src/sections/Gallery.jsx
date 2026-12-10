@@ -81,6 +81,7 @@ export default function Gallery() {
                     src={item.src}
                     alt={item.alt}
                     loading="lazy"
+                    decoding="async"
                     style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block', filter: 'saturate(0.72) contrast(1.02)', transition: 'transform 0.5s ease' }}
                     className="gallery-img"
                   />
