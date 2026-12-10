@@ -7,9 +7,11 @@
 
 **Project name:** InteractUp — Website Redesign  
 **Concept line:** *“Start small. Go national.”*  
-**Live website:** `[ADD DEPLOYED URL HERE]`  
-**Source code:** `[ADD GITHUB / DRIVE LINK HERE]`  
-**Walkthrough video:** `[ADD VIDEO LINK HERE]`
+**Live website:** [InteractUp on GitHub Pages](https://ranjithrosan17.github.io/interactup-nexus-redesign/)
+
+**Source code:** [GitHub repository](https://github.com/RANJITHROSAN17/interactup-nexus-redesign)
+
+**Walkthrough video:** Pending — add the public Drive or YouTube link after recording.
 
 ### One-line idea
 A bold, human-first redesign that turns InteractUp’s website into a clear launchpad for four audiences — students, colleges, companies, and community builders — while keeping the energy, warmth, and mission of the real InteractUp movement.
@@ -212,20 +214,18 @@ The layout was designed mobile-first in behavior and tested across breakpoints:
 
 ## 11. Deployment
 
-The site is deploy-ready.
+The site is published on GitHub Pages: [InteractUp on GitHub Pages](https://ranjithrosan17.github.io/interactup-nexus-redesign/).
 
-### Recommended: Vercel
-1. Push the project to GitHub.
-2. Import the repo in Vercel.
-3. Framework preset: Vite.
-4. Build command: `npm run build`  
-   Output directory: `dist`
-5. Deploy.
+### GitHub Pages (automated)
+- The workflow is `.github/workflows/deploy-pages.yml`.
+- GitHub Pages uses **GitHub Actions** as its build and deployment source.
+- On pushes to `main`, the workflow runs `npm ci`, builds the Vite app, and publishes `dist/`.
+- Vite automatically applies the repository subpath in GitHub Actions builds, and all public image URLs use the same base path.
 
-### Also works on Netlify
+### Other static hosts
 - Build command: `npm run build`
-- Publish directory: `dist`
-- `_redirects` file included for SPA routing.
+- Publish/output directory: `dist`
+- The included `public/_redirects` file supports Netlify SPA routing.
 
 ---
 

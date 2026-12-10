@@ -1,4 +1,5 @@
 import { ArrowUpRight, Linkedin, MessageCircle, Heart } from 'lucide-react';
+import { publicImage } from '../utils/assets';
 
 const FOOTER_LINKS = {
   explore: [
@@ -36,7 +37,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 20 }}>
-              <img src="/images/logo.png" alt="InteractUp logo" style={{ width: 44, height: 44, objectFit: 'contain' }} />
+              <img src={publicImage('logo.png')} alt="InteractUp logo" style={{ width: 44, height: 44, objectFit: 'contain' }} />
               <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 1 }}>
                 <span style={{ fontFamily: "'DM Sans', sans-serif", fontWeight: 800, fontSize: 20, letterSpacing: '0.08em', color: '#F7F4EE' }}>INTERACTUP</span>
                 <span style={{ fontSize: 9, fontWeight: 600, letterSpacing: '0.22em', color: '#93A090', marginTop: 4, textTransform: 'uppercase' }}>Accelerating Potential</span>

@@ -9,8 +9,9 @@ A complete redesign concept for [InteractUp](https://www.interactup.in/), built 
 
 ## 🌐 Live Website
 
-- **Live URL:** `[ADD YOUR DEPLOYED LINK HERE]`
-- **GitHub Repo:** `[ADD YOUR REPO LINK HERE]`
+- **Live URL:** [InteractUp on GitHub Pages](https://ranjithrosan17.github.io/interactup-nexus-redesign/)
+- **Source code:** [GitHub repository](https://github.com/RANJITHROSAN17/interactup-nexus-redesign)
+- **Deployment:** GitHub Actions workflow in `.github/workflows/deploy-pages.yml`.
 
 ---
 
@@ -52,17 +53,19 @@ The original InteractUp website had strong content and real impact, but the expe
 | Animations | Framer Motion |
 | Icons | Lucide React |
 | Fonts | Instrument Serif + DM Sans (Google Fonts) |
-| Deployment | Vercel / Netlify (static SPA) |
+| Deployment | GitHub Pages via GitHub Actions (static SPA) |
 
 ---
 
 ## Project Structure
 
 ```text
-interactup-redesign/
+interactup-nexus-redesign/
+├── .github/workflows/
+│   └── deploy-pages.yml     # Build and deploy to GitHub Pages
 ├── public/
 │   ├── images/              # Logo + gallery images
-│   └── _redirects           # Netlify SPA routing
+│   └── _redirects           # Netlify SPA routing (optional host)
 ├── src/
 │   ├── components/
 │   │   ├── Navbar.jsx
@@ -82,6 +85,8 @@ interactup-redesign/
 │   │   └── JoinCTA.jsx
 │   ├── data/
 │   │   └── content.js       # All site content in one place
+│   ├── utils/
+│   │   └── assets.js        # GitHub Pages-safe public image URLs
 │   ├── App.jsx
 │   ├── main.jsx
 │   └── index.css            # Design tokens + global styles
@@ -97,8 +102,8 @@ interactup-redesign/
 ## Run locally
 
 ```bash
-# 1. Install dependencies
-npm install
+# 1. Install the locked dependencies
+npm ci
 
 # 2. Start dev server
 npm run dev
@@ -116,23 +121,18 @@ The dev server runs on `http://localhost:4173`.
 
 ## Deploy
 
-### Vercel (recommended)
-1. Push this folder to a GitHub repository.
-2. Go to [vercel.com](https://vercel.com) → **Add New Project** → import the repo.
-3. Framework preset: **Vite** (auto-detected).
-4. Click **Deploy**.
+### GitHub Pages (configured)
 
-### Netlify
-1. Push to GitHub.
-2. Go to [netlify.com](https://netlify.com) → **Add new site** → import repo.
-3. Build command: `npm run build`
-4. Publish directory: `dist`
-5. Deploy. (The included `public/_redirects` handles SPA routing.)
+This repository deploys with the workflow in `.github/workflows/deploy-pages.yml`. The workflow requests GitHub Actions as the Pages source using its `pages: write` permission; if a repository policy blocks that update, set it manually under **Settings → Pages → Build and deployment → Source**.
 
-### GitHub Pages
-1. Install `gh-pages`: `npm install -D gh-pages`
-2. Set `base` in `vite.config.js` to your repo name if needed.
-3. Build and publish the `dist` folder.
+1. Push changes to `main` (or run the workflow manually from **Actions**); the workflow installs the locked dependencies, builds the Vite site, and publishes `dist/`.
+2. The Vite base path is derived from the repository name in GitHub Actions, and public images use the same base so the project site works at `/interactup-nexus-redesign/`.
+
+Live site: <https://ranjithrosan17.github.io/interactup-nexus-redesign/>
+
+### Other static hosts
+
+The project can also be hosted on Vercel or Netlify with build command `npm run build` and output directory `dist`. The included `public/_redirects` is for Netlify SPA routing.
 
 ---
 

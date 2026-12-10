@@ -4,27 +4,23 @@
 
 ## Required items
 
-- [ ] **Live Website link** — deploy the site (Vercel/Netlify) and paste the URL.
-- [ ] **Source Code link** — push to GitHub (public repo) or upload to Google Drive and paste the link.
-- [ ] **Walkthrough Video** — record a 2–5 min demo showing the site, key features, and your design decisions. Upload to Google Drive / YouTube (unlisted).
-- [ ] **Project Documentation** — included in `docs/PROJECT_DOCUMENTATION.md` and in the Word doc.
-- [ ] **Tools & AI Disclosure** — included in `docs/TOOLS_AND_AI_DISCLOSURE.md` and in the Word doc.
-- [ ] **One Word document (.docx)** — fill placeholders in `docs/InteractUp_Nexus_Round1_Submission.docx` with your links/name, then submit.
-- [ ] **Google Drive folder** — include walkthrough video + supporting materials (screenshots, docs, source zip if needed).
+- [ ] **Live website** — GitHub Pages: https://ranjithrosan17.github.io/interactup-nexus-redesign/
+- [x] **Source code** — public repository: https://github.com/RANJITHROSAN17/interactup-nexus-redesign
+- [ ] **Walkthrough video** — record a 2–5 minute demo and upload it to Google Drive or YouTube (unlisted).
+- [x] **Project documentation** — `docs/PROJECT_DOCUMENTATION.md` and the Word document.
+- [x] **Tools & AI disclosure** — `docs/TOOLS_AND_AI_DISCLOSURE.md` and the Word document.
+- [ ] **Final Word document (.docx)** — website/repository links are filled; add participant/team name, video link, Drive folder link, and signature if required.
+- [ ] **Google Drive folder** — add the walkthrough video and any supporting materials (screenshots, docs, source ZIP if needed).
 
-## Quick deploy (Vercel)
+## GitHub Pages deployment
 
-1. Create a GitHub repo and push this project.
-2. Go to https://vercel.com → Add New Project → Import repo.
-3. Framework: **Vite**. Build: `npm run build`. Output: `dist`.
-4. Deploy and copy the live URL.
+The repository includes `.github/workflows/deploy-pages.yml`. It builds the Vite project and publishes `dist/` on pushes to `main`; the workflow also requests GitHub Actions as the Pages source. If repository policy blocks the automatic setting change, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
 
-## Quick deploy (Netlify)
+Check the **Actions** tab until “Deploy GitHub Pages” succeeds.
 
-1. Push to GitHub.
-2. Go to https://netlify.com → Add new site → Import repo.
-3. Build command: `npm run build`. Publish directory: `dist`.
-4. Deploy.
+Live URL: https://ranjithrosan17.github.io/interactup-nexus-redesign/
+
+For an alternate static host, use `npm run build` and publish the `dist/` folder.
 
 ## Walkthrough video script (suggested)
 
